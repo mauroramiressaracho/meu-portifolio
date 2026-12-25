@@ -6,17 +6,13 @@
 <meta name="color-scheme" content="dark" />
 <meta name="description" content="Mauro Ramires — consultoria em tecnologia, automação e dados. Seu problema vem antes da tecnologia." />
 <meta property="og:type" content="website" />
-<meta property="og:locale" content="pt_BR" />
-<meta property="og:site_name" content="Mauro Ramires" />
 <meta property="og:title" content="Mauro Ramires | Tecnologia para resolver problemas de negócio" />
-<meta property="og:description" content="Consultoria em tecnologia, automação e dados. Seu problema vem antes da tecnologia." />
+<meta property="og:description" content="Mauro Ramires — consultoria em tecnologia, automação e dados. Seu problema vem antes da tecnologia." />
 <meta property="og:url" content="https://www.mauroramires.com.br/" />
 <meta property="og:image" content="https://www.mauroramires.com.br/og-portfolio.jpg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="627" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Mauro Ramires | Tecnologia para resolver problemas de negócio" />
-<meta name="twitter:description" content="Consultoria em tecnologia, automação e dados. Seu problema vem antes da tecnologia." />
+<meta name="twitter:description" content="Mauro Ramires — consultoria em tecnologia, automação e dados. Seu problema vem antes da tecnologia." />
 <meta name="twitter:image" content="https://www.mauroramires.com.br/og-portfolio.jpg" />
 <link rel="icon" href="data:," />
 <title>Mauro Ramires | Tecnologia para resolver problemas de negócio</title>
@@ -327,6 +323,50 @@ section{padding:104px 0;position:relative}
 .btn-whats{background:var(--green);color:#06280f;box-shadow:0 12px 36px rgba(37,211,102,.35)}
 .btn-whats:hover{transform:translateY(-2px);box-shadow:0 18px 44px rgba(37,211,102,.5)}
 
+/* game access */
+.btn-game{
+  background:linear-gradient(92deg,#f59e0b,#fbbf24 55%,#fde68a);color:#2a1700;
+  box-shadow:0 10px 32px rgba(245,158,11,.32);
+}
+.btn-game:hover{transform:translateY(-2px);box-shadow:0 16px 40px rgba(245,158,11,.45)}
+.btn-game svg{width:18px;height:18px}
+.game-panel{
+  position:relative;border-radius:32px;overflow:hidden;
+  border:1px solid rgba(251,191,36,.30);
+  background:
+    radial-gradient(560px 360px at 0% 0%,rgba(245,158,11,.16),transparent 62%),
+    radial-gradient(520px 380px at 100% 110%,rgba(139,92,246,.24),transparent 65%),
+    linear-gradient(160deg,#0d1326,#070b16 72%);
+  display:grid;grid-template-columns:1.02fr .98fr;
+  box-shadow:0 28px 70px rgba(0,0,0,.5);
+}
+.game-copy{padding:clamp(38px,5vw,60px)}
+.game-copy .kicker{color:#fbbf24}
+.game-copy h2{font-size:clamp(30px,4vw,46px);font-weight:800}
+.game-copy>p{color:var(--muted);font-size:17.5px;margin:18px 0 24px;max-width:520px}
+.game-phases{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 30px;padding:0;list-style:none}
+.game-phases li{
+  padding:8px 15px;border-radius:999px;border:1px solid rgba(251,191,36,.32);
+  background:rgba(245,158,11,.08);font-weight:700;font-size:13.5px;color:#fcd34d;
+}
+.game-note{margin-top:16px;font-size:14px;color:var(--muted2);font-weight:600}
+.game-visual{position:relative;min-height:400px}
+.game-visual svg{position:absolute;inset:0;width:100%;height:100%}
+.coin-float{transform-box:fill-box;transform-origin:center;animation:coinfloat 3.6s ease-in-out infinite}
+.coin-float.c2{animation-delay:-1.2s}.coin-float.c3{animation-delay:-2.1s}.coin-float.c4{animation-delay:-.6s}
+@keyframes coinfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+@media (max-width:900px){
+  .game-panel{grid-template-columns:1fr}
+  .game-visual{min-height:250px;order:-1}
+}
+@media (max-width:720px){
+  .game-panel{border-radius:26px}
+  .game-copy{padding:34px 24px 38px}
+  .game-copy h2{font-size:clamp(27px,7.8vw,36px)}
+  .game-copy>p{font-size:16.5px}
+  .game-visual{min-height:220px}
+}
+
 /* footer */
 footer{border-top:1px solid var(--line);padding:56px 0 calc(40px + var(--bottom-pad));background:var(--bg2)}
 .foot{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-start;justify-content:space-between}
@@ -476,6 +516,10 @@ footer{border-top:1px solid var(--line);padding:56px 0 calc(40px + var(--bottom-
           </a>
           <a class="btn btn-ghost" href="#processo">Ver como eu trabalho
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-game" href="https://www.mauroramires.com.br/jogo">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4c0 .9 1 1.5 1.8 1L20 13a1.2 1.2 0 0 0 0-2L8.8 3.8C8 3.3 7 3.9 7 4.8Z"/></svg>
+            Jogar meu portfólio
           </a>
         </div>
         <div class="hero-pills rise d4">
@@ -765,6 +809,107 @@ footer{border-top:1px solid var(--line);padding:56px 0 calc(40px + var(--bottom-
           <span>Automação</span><span>Python</span><span>SQL</span><span>Oracle</span><span>SQL Server</span>
           <span>APIs</span><span>BI</span><span>Qlik Sense</span><span>Power BI</span>
           <span>Inteligência Artificial</span><span>JavaScript</span><span>Desenvolvimento Web</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOGO -->
+  <section id="jogo" style="padding-top:8px;padding-bottom:64px">
+    <div class="wrap">
+      <div class="game-panel reveal">
+        <div class="game-copy">
+          <p class="kicker">Portfólio jogável</p>
+          <h2>Corra pelos trilhos <span class="grad-text">comigo.</span></h2>
+          <p>Corra pelos trilhos comigo e descubra minhas áreas de atuação nas fases do jogo: automação, dados, BI e IA.</p>
+          <ul class="game-phases" aria-label="Fases do jogo">
+            <li>Automação</li><li>Dados e BI</li><li>Inteligência Artificial</li><li>Sistemas e APIs</li><li>Comerciais com IA</li><li>Contato</li>
+          </ul>
+          <a class="btn btn-game" href="https://www.mauroramires.com.br/jogo">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.8v14.4c0 .9 1 1.5 1.8 1L20 13a1.2 1.2 0 0 0 0-2L8.8 3.8C8 3.3 7 3.9 7 4.8Z"/></svg>
+            Jogar agora
+          </a>
+          <p class="game-note">Funciona no celular e no computador, direto no navegador — é só deslizar o dedo.</p>
+        </div>
+        <div class="game-visual" aria-hidden="true">
+          <svg viewBox="0 0 560 440" preserveAspectRatio="xMidYMid slice">
+            <defs>
+              <linearGradient id="gameSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#241254"/><stop offset=".55" stop-color="#123a6b"/><stop offset="1" stop-color="#0a2a4a"/>
+              </linearGradient>
+              <radialGradient id="gameCoin" cx=".35" cy=".3" r=".9">
+                <stop offset="0" stop-color="#fef3c7"/><stop offset=".55" stop-color="#fbbf24"/><stop offset="1" stop-color="#d97706"/>
+              </radialGradient>
+              <radialGradient id="gameGlow" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#fbbf24" stop-opacity=".55"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <rect width="560" height="440" fill="url(#gameSky)"/>
+            <circle cx="468" cy="74" r="86" fill="url(#gameGlow)"/>
+            <circle cx="468" cy="74" r="30" fill="#fde68a"/>
+            <g fill="#e0f2fe">
+              <circle cx="52" cy="52" r="2.4" opacity=".9"/><circle cx="128" cy="34" r="1.8" opacity=".7"/>
+              <circle cx="216" cy="66" r="2.1" opacity=".8"/><circle cx="332" cy="40" r="1.7" opacity=".65"/>
+              <circle cx="404" cy="118" r="2" opacity=".7"/><circle cx="84" cy="112" r="1.7" opacity=".6"/>
+            </g>
+            <g fill="#0b1120">
+              <rect x="0" y="118" width="74" height="96"/><rect x="66" y="92" width="58" height="122"/>
+              <rect x="436" y="104" width="62" height="110"/><rect x="492" y="132" width="68" height="82"/>
+            </g>
+            <g fill="#fcd34d" opacity=".85">
+              <rect x="16" y="138" width="9" height="12"/><rect x="38" y="162" width="9" height="12"/>
+              <rect x="82" y="116" width="9" height="12"/><rect x="98" y="146" width="9" height="12"/>
+              <rect x="454" y="128" width="9" height="12"/><rect x="472" y="156" width="9" height="12"/>
+              <rect x="512" y="152" width="9" height="12"/>
+            </g>
+            <polygon points="0,440 560,440 350,190 210,190" fill="#131c30"/>
+            <polygon points="0,440 210,190 0,214" fill="#0a0f1e"/>
+            <polygon points="560,440 350,190 560,214" fill="#0a0f1e"/>
+            <g stroke="#43302a" stroke-linecap="round">
+              <line x1="34" y1="400" x2="526" y2="400" stroke-width="11"/>
+              <line x1="67" y1="360" x2="493" y2="360" stroke-width="9"/>
+              <line x1="97" y1="325" x2="463" y2="325" stroke-width="8"/>
+              <line x1="122" y1="295" x2="438" y2="295" stroke-width="7"/>
+              <line x1="143" y1="270" x2="417" y2="270" stroke-width="6"/>
+              <line x1="160" y1="250" x2="400" y2="250" stroke-width="5"/>
+              <line x1="172" y1="235" x2="388" y2="235" stroke-width="4"/>
+              <line x1="183" y1="222" x2="377" y2="222" stroke-width="4"/>
+            </g>
+            <g stroke="#cbd5e1" stroke-width="5" stroke-linecap="round">
+              <line x1="56" y1="440" x2="236" y2="192"/><line x1="124" y1="440" x2="250" y2="192"/>
+              <line x1="246" y1="440" x2="273" y2="192"/><line x1="314" y1="440" x2="287" y2="192"/>
+              <line x1="436" y1="440" x2="310" y2="192"/><line x1="504" y1="440" x2="324" y2="192"/>
+            </g>
+            <g>
+              <rect x="146" y="146" width="92" height="66" rx="10" fill="#e11d48"/>
+              <rect x="146" y="146" width="92" height="16" rx="8" fill="#fb7185"/>
+              <rect x="160" y="172" width="26" height="22" rx="4" fill="#1e293b"/>
+              <rect x="198" y="172" width="26" height="22" rx="4" fill="#1e293b"/>
+            </g>
+            <g>
+              <rect x="386" y="202" width="136" height="102" rx="12" fill="#0d9488"/>
+              <rect x="386" y="202" width="136" height="20" rx="10" fill="#2dd4bf"/>
+              <rect x="404" y="236" width="40" height="34" rx="5" fill="#134e4a"/>
+              <rect x="458" y="236" width="40" height="34" rx="5" fill="#134e4a"/>
+              <rect x="386" y="284" width="136" height="10" fill="#f59e0b"/>
+            </g>
+            <g>
+              <line x1="104" y1="300" x2="104" y2="238" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+              <rect x="62" y="206" width="84" height="34" rx="9" fill="#22d3ee"/>
+              <rect x="74" y="218" width="60" height="9" rx="4.5" fill="#083344" opacity=".55"/>
+            </g>
+            <g stroke="#b45309" stroke-width="2.5">
+              <g class="coin-float"><circle cx="280" cy="338" r="19" fill="url(#gameCoin)"/></g>
+              <g class="coin-float c2"><circle cx="280" cy="282" r="15" fill="url(#gameCoin)"/></g>
+              <g class="coin-float c3"><circle cx="280" cy="240" r="12" fill="url(#gameCoin)"/></g>
+              <g class="coin-float c4"><circle cx="280" cy="210" r="9" fill="url(#gameCoin)"/></g>
+            </g>
+            <g fill="#92400e" opacity=".6">
+              <path transform="translate(280 338) scale(1.15)" d="M0-8 L2.4-2.6 L8-2.4 L3.6 1.4 L4.8 7 L0 3.8 L-4.8 7 L-3.6 1.4 L-8-2.4 L-2.4-2.6 Z"/>
+              <path transform="translate(280 282) scale(.9)" d="M0-8 L2.4-2.6 L8-2.4 L3.6 1.4 L4.8 7 L0 3.8 L-4.8 7 L-3.6 1.4 L-8-2.4 L-2.4-2.6 Z"/>
+              <path transform="translate(280 240) scale(.72)" d="M0-8 L2.4-2.6 L8-2.4 L3.6 1.4 L4.8 7 L0 3.8 L-4.8 7 L-3.6 1.4 L-8-2.4 L-2.4-2.6 Z"/>
+            </g>
+          </svg>
         </div>
       </div>
     </div>
